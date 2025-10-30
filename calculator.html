@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./calculator.css">
+</head>
+<body>
+    <form>
+    <section>
+        <div id="res">Result:</div>
+        <label for="num1">Number 1:</label>
+        <input type="number" placeholder="Enter First Number" id="num1">
+        <label for="num2">Number 2:</label>
+        <input type="number" placeholder="Enter Second Number" id="num2">
+        <p>Operator</p>
+        <select >
+            <option>Choose Operator</option>
+            <option>Add(+)</option>
+            <option >Minus(-)</option>
+            <option >Multiply(*)</option>
+            <option >Divide(/)</option>
+        </select>
+        <button type="button" id="cal" onclick="calci()" >Calculate</button>
+        <button type="reset" id="reset" onclick="reset1()">Reset</button>
+    </section>
+    </form>
+    <script src="./calculator.js"></script>
+</body>
+</html>

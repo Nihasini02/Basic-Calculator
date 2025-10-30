@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    border: solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+    height: 500px;
+    font-size: 20px;
+    padding: 20px;
+   border-radius: 10px;
+}
+input,select{
+    width: 455px;
+    height: 40px;
+}
+input::placeholder{
+    font-size: 20px;
+}
+select{
+    background-color: royalblue;
+    color: white;
+    font-size: 20px;
+}
+div,button{
+     height: 40px;
+     width: 455px; ;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+#res{
+    border: 1px solid rgb(0, 0, 0);
+    justify-content: start;
+    padding-left: 10px;
+    background-color:rgba(255, 250, 205, 0.663);
+}
+#cal{
+    background-color:turquoise;
+    color: white;
+    font-size: 20px;
+}
+#reset{
+     background-color:orange;
+    font-size: 20px;
+}
